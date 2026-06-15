@@ -11,7 +11,13 @@
 - [x] Renderer para Canvas
 
 ## Fase 2: Entidades del Juego 🔄
-- [ ] Clase PacMan con movimiento y colisiones
+- [x] Clase PacMan con movimiento y colisiones COMPLETA ✅
+  - [x] Movimiento basado en grid con buffering de inputs
+  - [x] Detección de colisiones con paredes del maze
+  - [x] Sistema de animación de boca (waka-waka)
+  - [x] Consumo de pellets y power pellets
+  - [x] Warp tunnel (teletransporte por los lados)
+  - [x] Sistema de vidas y puntuación
 - [x] Clase Ghost con Máquina de Estados (IA) COMPLETA ✅
   - [x] Estado CHASE (persecución) - Distancia Manhattan
   - [x] Estado SCATTER (dispersión) - Esquinas asignadas
@@ -21,10 +27,14 @@
 - [ ] Sistema de colisiones entre entidades
 
 ## Fase 3: Tablero y Nivel
-- [ ] Clase Maze/Board
-- [ ] Sistema de grid/tiles
-- [ ] Píldoras normales y de poder
-- [ ] Detección de colisión con paredes
+- [x] Clase Maze/Board COMPLETA ✅
+  - [x] Grid 2D con layout clásico de Pac-Man
+  - [x] Sistema de tiles (paredes, pellets, power pellets)
+  - [x] Consumo de pellets con tracking de estado
+  - [x] Renderizado del laberinto
+  - [x] Warp tunnel integrado
+  - [x] Posiciones iniciales de Pac-Man y fantasmas
+- [ ] Integración completa Maze-Pacman-Ghosts
 
 ## Fase 4: Sistema de Juego
 - [ ] Gestión de puntuación
@@ -47,6 +57,6 @@
 
 ---
 
-**Estado Actual:** Fase 1 completada - Arquitectura base implementada con clases principales, tipos TypeScript estrictos, y estructura modular lista para expansión.
+**Estado Actual:** Fase 2 y 3 completadas parcialmente - PacMan y Maze implementados con todas las funcionalidades core. Ghost IA ya estaba completa desde la fase inicial.
 
-**Próximo Hito:** Implementar lógica completa de PacMan y la IA de fantasmas con máquina de estados.
+**Próximo Hito:** Integrar todas las entidades en el GameLoop y completar sistema de colisiones entre Pac-Man y fantasmas.

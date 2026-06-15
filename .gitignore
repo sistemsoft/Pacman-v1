@@ -1,46 +1,35 @@
 ```
+# Compiled and build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+*.o
+*.obj
+
 # Dependencies
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Build outputs
-dist/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# IDE
+# Editors
 .vscode/
 .idea/
-
-# Python cache (if any Python files exist in the project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Temporary files
-*.tmp
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
+# Coverage
 coverage/
-htmlcov/
-.coverage
-
-# Package manager
-package-lock.json
-yarn.lock
-
-# TypeScript
-*.tsbuildinfo
+.nyc_output/
 ```

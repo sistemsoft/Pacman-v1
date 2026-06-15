@@ -132,5 +132,18 @@ export interface IEntity {
   collidesWith(other: IEntity): boolean;
 }
 
-// Exportar tipo genérico para uso flexible
-export type Entity = IEntity;
+// Clase base abstracta (referencia forward para tipos)
+// La implementación concreta está en entities/Entity.ts
+export declare class Entity implements IEntity {
+  readonly id: string;
+  readonly type: EntityType;
+  position: WorldPosition;
+  direction: Direction;
+  isActive: boolean;
+  
+  update(deltaTime: number): void;
+  render(ctx: CanvasRenderingContext2D): void;
+  getGridPosition(tileSize: number): GridPosition;
+  getBounds(): { x: number; y: number; width: number; height: number };
+  collidesWith(other: IEntity): boolean;
+}
